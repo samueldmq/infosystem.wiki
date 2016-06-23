@@ -1,32 +1,32 @@
 # Welcome to the infosystem wiki!
 
-1. **Criar a pasta do projeto**
+1. **Create the project folder**
 
-2. **Criar os seguintes arquivos na pasta raiz do projeto:**
+2. **Add the following files to the project folder**
 
-        requirements.txt - onde e colocado todos os pacotes que são necessários no projeto, que basicamente se resume ao infosystem;
+        requirements.txt - where are put all the necessary packages in the projects, that basically resume in infosystem;
 
- 		setup.cfg - descrever os dados do projeto;
+ 		setup.cfg - describe the project data;
 
- 		setup.py - configuração da geração do arquivo que ira ser executado no servidor;
+ 		setup.py - the file generation configuration that would be running on the server;
 
- 		tox.ini - versao do python e testes;
+ 		tox.ini - python version and test;
  		
- 		.gitignore - descrever os arquivos e pastas que serao ignorados quando o projeto for adicionado a um repositorio;
+ 		.gitignore - describe the files and folders that would be ignored when the project will be add in one repository;
 
- 		app.py - programacao da aplicacao;
+ 		app.py - programming of application;
 
-3. **Criar uma nova pasta dentro da pasta raiz do projeto**
+3. **Create a new folder inside the project root folder**
 
-4. **Adicionar os seguintes arquivos na nova pasta**
+4. **Add the following files in the new folder**
 
- 		__init__.py - arquivo padrao do python, utilizado para carregar os pacotes;
+ 		__init__.py - python standard file, use to upload packages;
 
- 		system.py - declarar os controllers;
+ 		system.py - declare the controllers;
 
-5. **Fazer o import do arquivo system no arquivo app.py**
+5. **Make the file system import on the file app.py**
 
-6. **Executar o comando:**
+6. **Run command:**
 
 `pip3 install infosystem`
 
@@ -36,6 +36,6 @@
 ***
 
 
-**Para testes:**
+**For tests:**
 
-Fazer o download no Google Chromium do aplicativo postman, para gerar as requisições.
+Make download on Google Chromium of postman app, to generate requests.
